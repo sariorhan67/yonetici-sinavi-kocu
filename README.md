@@ -1,0 +1,1 @@
+# yonetici-sinavi-kocu
